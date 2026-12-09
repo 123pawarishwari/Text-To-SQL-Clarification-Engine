@@ -1,0 +1,293 @@
+{
+  "run_date": "2026-12-08",
+  "provider": "demo",
+  "model": "none (scripted templates)",
+  "clarification_detection": {
+    "development": {
+      "tp": 14,
+      "fp": 0,
+      "tn": 15,
+      "fn": 1,
+      "total": 30,
+      "ai_errors": 0,
+      "accuracy": 0.967,
+      "precision": 1.0,
+      "recall": 0.933,
+      "mistakes": [
+        {
+          "id": "D13",
+          "question": "Which categories are our strongest?",
+          "expected_ambiguous": true
+        }
+      ]
+    },
+    "independent": {
+      "tp": 9,
+      "fp": 0,
+      "tn": 20,
+      "fn": 11,
+      "total": 40,
+      "ai_errors": 0,
+      "accuracy": 0.725,
+      "precision": 1.0,
+      "recall": 0.45,
+      "mistakes": [
+        {
+          "id": "I08",
+          "question": "How much money did we collect in 2025?",
+          "expected_ambiguous": true
+        },
+        {
+          "id": "I09",
+          "question": "How much have we refunded so far, including partial refunds?",
+          "expected_ambiguous": true
+        },
+        {
+          "id": "I14",
+          "question": "Show me sales by city.",
+          "expected_ambiguous": true
+        },
+        {
+          "id": "I22",
+          "question": "What's our revenue growth?",
+          "expected_ambiguous": true
+        },
+        {
+          "id": "I26",
+          "question": "How many pending transactions do we have?",
+          "expected_ambiguous": true
+        },
+        {
+          "id": "I28",
+          "question": "List the customers we've lost.",
+          "expected_ambiguous": true
+        },
+        {
+          "id": "I30",
+          "question": "What's the failure rate for orders?",
+          "expected_ambiguous": true
+        },
+        {
+          "id": "I32",
+          "question": "Give me the monthly trend for the big categories.",
+          "expected_ambiguous": true
+        },
+        {
+          "id": "I34",
+          "question": "How many new buyers did we get this year?",
+          "expected_ambiguous": true
+        },
+        {
+          "id": "I38",
+          "question": "What's the average spend per customer?",
+          "expected_ambiguous": true
+        },
+        {
+          "id": "I40",
+          "question": "Which customers have payment problems?",
+          "expected_ambiguous": true
+        }
+      ]
+    }
+  },
+  "sql_execution": {
+    "development": {
+      "clear_questions": 15,
+      "success": 10,
+      "rejected": 0,
+      "ai": 5,
+      "database": 0,
+      "failures": [
+        {
+          "id": "D26",
+          "question": "Show the 20 most recent orders.",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "D27",
+          "question": "Show completed payments last month.",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "D28",
+          "question": "List orders above 10000.",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "D29",
+          "question": "How many payments failed last month?",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "D30",
+          "question": "What is the average order value this year?",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        }
+      ]
+    },
+    "independent": {
+      "clear_questions": 20,
+      "success": 2,
+      "rejected": 0,
+      "ai": 18,
+      "database": 0,
+      "failures": [
+        {
+          "id": "I02",
+          "question": "How many customers signed up last month?",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I04",
+          "question": "What was revenue last month?",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I07",
+          "question": "List the 20 most recent orders with customer name and total amount.",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I10",
+          "question": "What's the best-selling category by units sold in completed orders?",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I13",
+          "question": "Which customers have never placed an order?",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I15",
+          "question": "Revenue by country for 2025",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I17",
+          "question": "Which customers have spent more than 50,000 in completed orders?",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I18",
+          "question": "What is the average order value for completed orders last month?",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I20",
+          "question": "Compare revenue last month with the month before it.",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I23",
+          "question": "Which product has generated the most revenue from completed orders, all time?",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I25",
+          "question": "How many payments currently have pending status?",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I27",
+          "question": "List customers with no orders in the last 90 days, including those who never ordered.",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I29",
+          "question": "What percentage of payments failed last month, by payment method?",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I31",
+          "question": "What are the top 3 payment methods by number of completed payments?",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I33",
+          "question": "Which completed orders don't have a completed payment?",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I35",
+          "question": "Show total quantity sold per product in completed orders, highest first.",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I37",
+          "question": "Which products have never been ordered?",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        },
+        {
+          "id": "I39",
+          "question": "For each category, which product had the highest revenue last month?",
+          "error": "Demo mode only understands the example questions. Set AI_PROVIDER to gemini or openai (with an API key) for any question."
+        }
+      ]
+    }
+  },
+  "interpretation_overlap": [
+    {
+      "question": "Show me last month's best customers.",
+      "intended": "Highest revenue generated (value of completed orders)",
+      "guess": "Top 10 customers by number of orders for last month",
+      "same_names_in_top10": 2,
+      "rows": 10
+    },
+    {
+      "question": "Show me last month's best customers.",
+      "intended": "Highest number of orders",
+      "guess": "Top 10 customers by number of orders for last month",
+      "same_names_in_top10": 10,
+      "rows": 10
+    },
+    {
+      "question": "Show me last month's best customers.",
+      "intended": "Highest total spending (money actually paid)",
+      "guess": "Top 10 customers by number of orders for last month",
+      "same_names_in_top10": 2,
+      "rows": 10
+    },
+    {
+      "question": "Show me last month's best customers.",
+      "intended": "Most recent purchases",
+      "guess": "Top 10 customers by number of orders for last month",
+      "same_names_in_top10": 1,
+      "rows": 10
+    },
+    {
+      "question": "Find high-value customers.",
+      "intended": "Total spending",
+      "guess": "Top 10 customers by number of orders",
+      "same_names_in_top10": 8,
+      "rows": 10
+    },
+    {
+      "question": "Find high-value customers.",
+      "intended": "Order frequency",
+      "guess": "Top 10 customers by number of orders",
+      "same_names_in_top10": 10,
+      "rows": 10
+    },
+    {
+      "question": "Find high-value customers.",
+      "intended": "Average order value",
+      "guess": "Top 10 customers by number of orders",
+      "same_names_in_top10": 0,
+      "rows": 10
+    },
+    {
+      "question": "Show top-selling products.",
+      "intended": "Units sold",
+      "guess": "Top 10 products by units sold",
+      "same_names_in_top10": 10,
+      "rows": 10
+    },
+    {
+      "question": "Show top-selling products.",
+      "intended": "Revenue",
+      "guess": "Top 10 products by units sold",
+      "same_names_in_top10": 4,
+      "rows": 10
+    }
+  ]
+}

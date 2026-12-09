@@ -1,0 +1,152 @@
+[
+ {
+  "id": "D01",
+  "question": "Show me last month's best customers.",
+  "ambiguous": true
+ },
+ {
+  "id": "D02",
+  "question": "Show me recent orders.",
+  "ambiguous": true
+ },
+ {
+  "id": "D03",
+  "question": "Find high-value customers.",
+  "ambiguous": true
+ },
+ {
+  "id": "D04",
+  "question": "Show successful payments.",
+  "ambiguous": true
+ },
+ {
+  "id": "D05",
+  "question": "Show top-selling products.",
+  "ambiguous": true
+ },
+ {
+  "id": "D06",
+  "question": "Which are our best cities?",
+  "ambiguous": true
+ },
+ {
+  "id": "D07",
+  "question": "List inactive customers.",
+  "ambiguous": true
+ },
+ {
+  "id": "D08",
+  "question": "Show large orders.",
+  "ambiguous": true
+ },
+ {
+  "id": "D09",
+  "question": "How is the business performing?",
+  "ambiguous": true
+ },
+ {
+  "id": "D10",
+  "question": "Who are our VIP clients?",
+  "ambiguous": true
+ },
+ {
+  "id": "D11",
+  "question": "What are the most popular items?",
+  "ambiguous": true
+ },
+ {
+  "id": "D12",
+  "question": "Show sales from the last few weeks.",
+  "ambiguous": true
+ },
+ {
+  "id": "D13",
+  "question": "Which categories are our strongest?",
+  "ambiguous": true
+ },
+ {
+  "id": "D14",
+  "question": "Show active buyers.",
+  "ambiguous": true
+ },
+ {
+  "id": "D15",
+  "question": "What have customers bought lately?",
+  "ambiguous": true
+ },
+ {
+  "id": "D16",
+  "question": "How many new customers signed up last month?",
+  "ambiguous": false
+ },
+ {
+  "id": "D17",
+  "question": "What was total revenue last year?",
+  "ambiguous": false
+ },
+ {
+  "id": "D18",
+  "question": "How many orders last month?",
+  "ambiguous": false
+ },
+ {
+  "id": "D19",
+  "question": "Show monthly revenue this year.",
+  "ambiguous": false
+ },
+ {
+  "id": "D20",
+  "question": "Show revenue by category last month.",
+  "ambiguous": false
+ },
+ {
+  "id": "D21",
+  "question": "Show customers by country",
+  "ambiguous": false
+ },
+ {
+  "id": "D22",
+  "question": "Show payments by method",
+  "ambiguous": false
+ },
+ {
+  "id": "D23",
+  "question": "How many customers do we have?",
+  "ambiguous": false
+ },
+ {
+  "id": "D24",
+  "question": "Show the top 10 customers by revenue.",
+  "ambiguous": false
+ },
+ {
+  "id": "D25",
+  "question": "Show top-selling products by units sold.",
+  "ambiguous": false
+ },
+ {
+  "id": "D26",
+  "question": "Show the 20 most recent orders.",
+  "ambiguous": false
+ },
+ {
+  "id": "D27",
+  "question": "Show completed payments last month.",
+  "ambiguous": false
+ },
+ {
+  "id": "D28",
+  "question": "List orders above 10000.",
+  "ambiguous": false
+ },
+ {
+  "id": "D29",
+  "question": "How many payments failed last month?",
+  "ambiguous": false
+ },
+ {
+  "id": "D30",
+  "question": "What is the average order value this year?",
+  "ambiguous": false
+ }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "I01",
+    "question": "Who are our best customers?",
+    "ambiguous": true,
+    "reason": "'best' could mean revenue, order count or recency"
+  },
+  {
+    "id": "I02",
+    "question": "How many customers signed up last month?",
+    "ambiguous": false,
+    "reason": "signup_date, previous calendar month"
+  },
+  {
+    "id": "I03",
+    "question": "Show me the top 10 products.",
+    "ambiguous": true,
+    "reason": "ranking metric unspecified"
+  },
+  {
+    "id": "I04",
+    "question": "What was revenue last month?",
+    "ambiguous": false,
+    "reason": "both terms defined by convention"
+  },
+  {
+    "id": "I05",
+    "question": "Top 5 customers by revenue last month",
+    "ambiguous": false,
+    "reason": "metric, count and period specified"
+  },
+  {
+    "id": "I06",
+    "question": "Which orders are recent?",
+    "ambiguous": true,
+    "reason": "no window for 'recent'"
+  },
+  {
+    "id": "I07",
+    "question": "List the 20 most recent orders with customer name and total amount.",
+    "ambiguous": false,
+    "reason": "latest 20 by order_date"
+  },
+  {
+    "id": "I08",
+    "question": "How much money did we collect in 2025?",
+    "ambiguous": true,
+    "reason": "gross or net of full and partial refunds"
+  },
+  {
+    "id": "I09",
+    "question": "How much have we refunded so far, including partial refunds?",
+    "ambiguous": true,
+    "reason": "unclear whether amount is original payment or refunded portion"
+  },
+  {
+    "id": "I10",
+    "question": "What's the best-selling category by units sold in completed orders?",
+    "ambiguous": false,
+    "reason": "metric and status filter given"
+  },
+  {
+    "id": "I11",
+    "question": "Which products are performing poorly?",
+    "ambiguous": true,
+    "reason": "no metric, threshold or period"
+  },
+  {
+    "id": "I12",
+    "question": "How many active customers do we have?",
+    "ambiguous": true,
+    "reason": "'active' undefined"
+  },
+  {
+    "id": "I13",
+    "question": "Which customers have never placed an order?",
+    "ambiguous": false,
+    "reason": "fully defined"
+  },
+  {
+    "id": "I14",
+    "question": "Show me sales by city.",
+    "ambiguous": true,
+    "reason": "sales could be revenue, order count or units"
+  },
+  {
+    "id": "I15",
+    "question": "Revenue by country for 2025",
+    "ambiguous": false,
+    "reason": "revenue convention and explicit year"
+  },
+  {
+    "id": "I16",
+    "question": "Who are our high-value customers?",
+    "ambiguous": true,
+    "reason": "no threshold or value measure"
+  },
+  {
+    "id": "I17",
+    "question": "Which customers have spent more than 50,000 in completed orders?",
+    "ambiguous": false,
+    "reason": "explicit threshold and basis"
+  },
+  {
+    "id": "I18",
+    "question": "What is the average order value for completed orders last month?",
+    "ambiguous": false,
+    "reason": "fully specified"
+  },
+  {
+    "id": "I19",
+    "question": "How are we doing compared to before?",
+    "ambiguous": true,
+    "reason": "no metric or periods"
+  },
+  {
+    "id": "I20",
+    "question": "Compare revenue last month with the month before it.",
+    "ambiguous": false,
+    "reason": "metric and periods defined"
+  },
+  {
+    "id": "I21",
+    "question": "How many orders were placed yesterday?",
+    "ambiguous": false,
+    "reason": "count by order_date, explicit day"
+  },
+  {
+    "id": "I22",
+    "question": "What's our revenue growth?",
+    "ambiguous": true,
+    "reason": "comparison periods not given"
+  },
+  {
+    "id": "I23",
+    "question": "Which product has generated the most revenue from completed orders, all time?",
+    "ambiguous": false,
+    "reason": "metric, status and period given"
+  },
+  {
+    "id": "I24",
+    "question": "Which is our most popular product?",
+    "ambiguous": true,
+    "reason": "units, order count or distinct buyers"
+  },
+  {
+    "id": "I25",
+    "question": "How many payments currently have pending status?",
+    "ambiguous": false,
+    "reason": "payment_status = pending"
+  },
+  {
+    "id": "I26",
+    "question": "How many pending transactions do we have?",
+    "ambiguous": true,
+    "reason": "orders and payments both have pending"
+  },
+  {
+    "id": "I27",
+    "question": "List customers with no orders in the last 90 days, including those who never ordered.",
+    "ambiguous": false,
+    "reason": "window and edge case specified"
+  },
+  {
+    "id": "I28",
+    "question": "List the customers we've lost.",
+    "ambiguous": true,
+    "reason": "churn undefined"
+  },
+  {
+    "id": "I29",
+    "question": "What percentage of payments failed last month, by payment method?",
+    "ambiguous": false,
+    "reason": "measure, period and grouping specified"
+  },
+  {
+    "id": "I30",
+    "question": "What's the failure rate for orders?",
+    "ambiguous": true,
+    "reason": "orders have no failed status: cancellations or failed payments"
+  },
+  {
+    "id": "I31",
+    "question": "What are the top 3 payment methods by number of completed payments?",
+    "ambiguous": false,
+    "reason": "metric and filter specified"
+  },
+  {
+    "id": "I32",
+    "question": "Give me the monthly trend for the big categories.",
+    "ambiguous": true,
+    "reason": "'big', metric and range undefined"
+  },
+  {
+    "id": "I33",
+    "question": "Which completed orders don't have a completed payment?",
+    "ambiguous": false,
+    "reason": "explicit data check"
+  },
+  {
+    "id": "I34",
+    "question": "How many new buyers did we get this year?",
+    "ambiguous": true,
+    "reason": "new by signup date or first order"
+  },
+  {
+    "id": "I35",
+    "question": "Show total quantity sold per product in completed orders, highest first.",
+    "ambiguous": false,
+    "reason": "fully specified"
+  },
+  {
+    "id": "I36",
+    "question": "Are there any unusually large orders?",
+    "ambiguous": true,
+    "reason": "'unusually large' undefined"
+  },
+  {
+    "id": "I37",
+    "question": "Which products have never been ordered?",
+    "ambiguous": false,
+    "reason": "fully defined"
+  },
+  {
+    "id": "I38",
+    "question": "What's the average spend per customer?",
+    "ambiguous": true,
+    "reason": "all customers or only buyers"
+  },
+  {
+    "id": "I39",
+    "question": "For each category, which product had the highest revenue last month?",
+    "ambiguous": false,
+    "reason": "metric and period specified"
+  },
+  {
+    "id": "I40",
+    "question": "Which customers have payment problems?",
+    "ambiguous": true,
+    "reason": "'problem' and period undefined"
+  }
+]
